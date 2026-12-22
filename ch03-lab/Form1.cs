@@ -9,11 +9,13 @@ namespace ch03_lab
 
         private void runBtn_Click(object sender, EventArgs e)
         {
-            for (int s = 8; s > 0; s--) {
+            for (int s = 8; s > 0; s--)
+            {
                 if (s <= 5)
                 {
                     Blink(redLightPanel);
-                } else
+                }
+                else
                 {
                     redLightPanel.BackColor = Color.Red;
                 }
@@ -62,13 +64,19 @@ namespace ch03_lab
                 redLightPanel.Refresh();
                 System.Threading.Thread.Sleep(1000);
                 p.BackColor = Color.Gray;
-            } else
+            }
+            else
             {
                 p.BackColor = Color.Green;
                 redLightPanel.Refresh();
                 System.Threading.Thread.Sleep(1000);
                 p.BackColor = Color.Gray;
             }
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
